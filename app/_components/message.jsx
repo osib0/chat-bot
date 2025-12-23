@@ -52,8 +52,8 @@ export default function ChatMessage({ message }) {
   const getBubbleClass = () => {
     if (isUser) return "bg-purple-500 text-white ml-auto max-w-3xl";
     if (isError)
-      return "bg-red-50 dark:bg-red-950/20 border border-red-200 dark:border-red-800 text-red-600 dark:text-red-400 max-w-md";
-    return "bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-gray-100 max-w-3xl";
+      return "bg-red-50 border border-red-200  text-red-600 max-w-md";
+    return "bg-gray-100 text-gray-900 max-w-3xl";
   };
 
   if (isError) {
