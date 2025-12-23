@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import { URL } from "@/constants";
 import ChatInput from "./_components/chatinput";
 import Sidebar from "./_components/sidebar";
-import { ChevronLeft, Plus, Mic, Send } from "lucide-react";
+import { ChevronLeft, Menu, Mic, Send } from "lucide-react";
 import ChatMessage from "./_components/message";
 
 export default function Page() {
@@ -177,7 +177,7 @@ export default function Page() {
             className="md:hidden p-2 rounded hover:bg-gray-100"
             onClick={() => setIsSidebarOpen(true)}
           >
-            <Plus className="w-5 h-5" />
+            <Menu className="w-5 h-5" />
           </button>
         </header>
 
