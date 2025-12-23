@@ -93,7 +93,7 @@ export default function Page() {
         method: "POST",
         headers: {
           Authorization:
-            `Bearer ${process.env.GROQ_API_KEY}`,
+            `Bearer ${process.env.NEXT_PUBLIC_API_KEY}`,
           "Content-Type": "application/json",
         },
         body: JSON.stringify(fullPayload),
